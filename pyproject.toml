@@ -13,6 +13,9 @@ dependencies = [
 ]
 license = { text = "MIT" }
 
+[project.scripts]
+azure-devops-mcp = "azure_devops_mcp.server:main"
+
 [project.optional-dependencies]
 dev = [
     "mcp[cli]>=0.9.0",
