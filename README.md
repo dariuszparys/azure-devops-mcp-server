@@ -12,6 +12,12 @@ MCP server for Azure DevOps - manage pull requests, work items, pipelines, and v
 
 ## Quick Start
 
+### For Claude Desktop Users
+
+Want to use this with Claude Desktop? See the **[Claude Desktop Setup Guide](docs/claude_desktop_setup.md)** for step-by-step instructions.
+
+### For Development/Testing
+
 ```bash
 # 1. Clone repository
 git clone <repo-url>
@@ -31,7 +37,8 @@ make run
 
 ## Documentation
 
-- [Setup Guide](docs/setup.md) - Installation and configuration
+- **[Claude Desktop Setup](docs/claude_desktop_setup.md)** - Use with Claude Desktop app
+- [Setup Guide](docs/setup.md) - Installation and configuration for development
 - [Tool Reference](docs/tools.md) - Complete tool documentation
 - [Troubleshooting](docs/troubleshooting.md) - Common issues and solutions
 
